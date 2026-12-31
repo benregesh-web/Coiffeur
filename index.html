@@ -1,13 +1,8 @@
-
+<!doctype html>
+<html lang="fr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f5f0">
-  <title>Atelier — Boutique indépendante</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
   <meta name="theme-color" content="#f7f3ed">
   <meta name="description" content="Coiffure Élégance à Cocody, Abidjan : coupes, tresses, mèches et soins. Prenez rendez-vous sur WhatsApp.">
   <title>Coiffure Élégance — Salon à Abidjan Cocody</title>
@@ -15,11 +10,6 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="announcement">Bienvenue dans ma boutique <span>•</span> Livraison offerte dès 60 €</div>
-  <header class="header">
-    <a class="brand" href="#accueil" aria-label="Atelier, accueil"><span class="brand-mark">A</span><span>atelier<span class="brand-dot">.</span></span></a>
-    <nav aria-label="Navigation principale"><a href="#boutique">La boutique</a><a href="#histoire">Notre histoire</a><a href="#contact">Contact</a></nav>
-    <div class="header-actions"><button class="icon-button search-toggle" id="search-toggle" aria-label="Rechercher un article" aria-expanded="false">⌕</button><button class="bag-button" id="open-cart" aria-label="Ouvrir le panier">Panier <span id="cart-count">0</span></button><button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button></div>
   <header class="site-header">
     <a class="brand" href="#accueil" aria-label="Coiffure Élégance, accueil"><span class="brand-mark">É</span><span>Coiffure <b>Élégance</b></span></a>
     <nav aria-label="Navigation principale">
@@ -30,9 +20,42 @@
 
   <main>
     <section class="hero" id="accueil">
-      <div class="hero-copy"><p class="eyebrow">LE BEAU, TOUT SIMPLEMENT</p><h1>Des objets faits<br>pour <em>durer.</em></h1><p class="hero-text">Découvrez une sélection de pièces choisies avec soin, imaginées pour apporter un peu plus de beauté au quotidien.</p><a class="button dark" href="#boutique">Explorer la boutique <span>↗</span></a><div class="hero-note"><span class="note-stars">★★★★★</span><span>Créations choisies avec cœur</span></div></div>
-      <div class="hero-image"><img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1200&q=85" alt="Intérieur lumineux décoré avec des objets artisanaux"><div class="image-caption"><span>La sélection du moment</span><span>01 / 04</span></div></div>
-      <div class="hero-index">01 — 04</div>
       <div class="hero-copy">
         <p class="eyebrow"><span></span> SALON DE COIFFURE · ABIDJAN COCODY</p>
         <h1>Révélez votre<br><em>élégance.</em></h1>
+        <p class="hero-intro">Des coiffures soignées, un accueil chaleureux et un style qui vous ressemble. Pour elle, pour lui et pour les enfants.</p>
+        <div class="hero-actions"><a class="button button-dark" href="https://wa.me/2250710066132?text=Bonjour%2C%20je%20souhaite%20prendre%20rendez-vous%20au%20salon." target="_blank" rel="noopener noreferrer">Réserver sur WhatsApp <span aria-hidden="true">↗</span></a><a class="quiet-link" href="#services">Découvrir nos services <span aria-hidden="true">↓</span></a></div>
+        <div class="hero-meta"><span class="meta-icon" aria-hidden="true">✳</span><span><b>À votre écoute depuis 3 ans</b><small>Du mardi au dimanche, 8 h – 20 h</small></span></div>
+      </div>
+      <div class="hero-visual"><img src="https://benregesh-web.github.io/Coiffeur/photo1.png" alt="Bienvenue chez Coiffure Élégance à Abidjan" fetchpriority="high"><div class="hero-label"><span>Votre moment beauté</span><span>ABIDJAN · COCODY</span></div><span class="hero-stamp" aria-hidden="true">BEAUTÉ<br>& STYLE</span></div>
+    </section>
+
+    <section class="service-band" aria-label="Nos engagements"><div><span aria-hidden="true">✦</span><p><b>Un style qui vous ressemble</b><small>Conseils et coiffures personnalisés</small></p></div><div><span aria-hidden="true">✳</span><p><b>Pour toute la famille</b><small>Femmes, hommes et enfants</small></p></div><div><span aria-hidden="true">♡</span><p><b>Un accueil chaleureux</b><small>Votre confort, notre priorité</small></p></div></section>
+
+    <section class="services section-wrap" id="services">
+      <div class="section-top"><div><p class="eyebrow">LE SOIN DU DÉTAIL</p><h2>Nos services</h2><p class="section-lead">La touche juste pour prendre soin de vous et de vos cheveux.</p></div><a class="quiet-link" href="https://wa.me/2250710066132?text=Bonjour%2C%20je%20voudrais%20des%20informations%20sur%20vos%20services." target="_blank" rel="noopener noreferrer">Une question ? Écrivez-nous ↗</a></div>
+      <div class="service-list">
+        <article class="service-card"><span class="service-no">01</span><div><h3>Coupe & coiffage</h3><p>Une coupe adaptée et une mise en beauté soignée.</p></div><strong>5 000 <small>FCFA</small></strong></article>
+        <article class="service-card"><span class="service-no">02</span><div><h3>Tresses & mèches</h3><p>Des styles travaillés selon vos envies et votre personnalité.</p></div><strong>À partir de 15 000 <small>FCFA</small></strong></article>
+        <article class="service-card"><span class="service-no">03</span><div><h3>Soins & lavage</h3><p>Un moment de soin et de douceur pour vos cheveux.</p></div><strong>3 000 <small>FCFA</small></strong></article>
+      </div>
+      <p class="price-note">Les tarifs des tresses et mèches varient selon le style choisi. Contactez-nous pour un devis.</p>
+    </section>
+
+    <section class="gallery-section" id="galerie">
+      <div class="section-wrap"><div class="gallery-heading"><div><p class="eyebrow">INSPIRATION</p><h2>Quelques styles<br><em>signés Élégance.</em></h2></div><p>Chaque détail compte. Découvrez quelques-unes de nos inspirations et imaginons ensemble votre prochaine coiffure.</p></div>
+        <div class="gallery-grid">
+          <figure class="gallery-item gallery-large"><img src="https://benregesh-web.github.io/Coiffeur/coupehomme.png" alt="Exemple de coupe homme réalisée au salon" loading="lazy"><figcaption>Coupe & coiffage</figcaption></figure>
+          <figure class="gallery-item"><img src="https://benregesh-web.github.io/Coiffeur/tresses.png" alt="Inspiration de tresses" loading="lazy"><figcaption>Tresses</figcaption></figure>
+          <figure class="gallery-item"><img src="https://benregesh-web.github.io/Coiffeur/meches.png" alt="Inspiration de mèches" loading="lazy"><figcaption>Mèches</figcaption></figure>
+          <figure class="gallery-item"><img src="https://benregesh-web.github.io/Coiffeur/photo2.png" alt="Une autre inspiration coiffure du salon" loading="lazy"><figcaption>Votre prochain style</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="appointment" id="contact"><div class="appointment-inner"><p class="eyebrow">ON S’OCCUPE DE VOUS</p><h2>Votre prochain rendez-vous<br>commence ici.</h2><p>Écrivez-nous sur WhatsApp pour choisir votre prestation et convenir d’une heure.</p><a class="button button-light" href="https://wa.me/2250710066132?text=Bonjour%20Coiffure%20%C3%89l%C3%A9gance%2C%20je%20souhaite%20prendre%20rendez-vous.%20Quelle%20est%20votre%20prochaine%20disponibilit%C3%A9%20%3F" target="_blank" rel="noopener noreferrer"><span class="whatsapp-mark" aria-hidden="true">◉</span> Prendre rendez-vous sur WhatsApp <span aria-hidden="true">↗</span></a><small>Ouvert du mardi au dimanche · 8 h – 20 h</small></div></section>
+  </main>
+
+  <footer class="footer"><a class="brand footer-brand" href="#accueil"><span class="brand-mark">É</span><span>Coiffure <b>Élégance</b></span></a><p>Votre salon de coiffure à Abidjan, Cocody.</p><a class="footer-contact" href="https://wa.me/2250710066132" target="_blank" rel="noopener noreferrer">WhatsApp : +225 07 10 06 61 32 ↗</a><small>© 2026 Coiffure Élégance · Abidjan, Cocody</small></footer>
+</body>
+</html>
