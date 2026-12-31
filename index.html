@@ -1,55 +1,38 @@
- <!DOCTYPE html>
 
-<html>
 <head>
-  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
-  <title>Coiffure Élégance - Salon à Abidjan</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5f0">
+  <title>Atelier — Boutique indépendante</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <meta name="theme-color" content="#f7f3ed">
+  <meta name="description" content="Coiffure Élégance à Cocody, Abidjan : coupes, tresses, mèches et soins. Prenez rendez-vous sur WhatsApp.">
+  <title>Coiffure Élégance — Salon à Abidjan Cocody</title>
+  <link rel="preconnect" href="https://benregesh-web.github.io">
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  
-  <header>
-    <nav>
-      <a href="#">Accueil</a>
-      <a href="#objectifs">Objectifs</a>
-      <a href="#galerie">Galerie</a>
-      <a href="#contact">Contact</a>
+  <div class="announcement">Bienvenue dans ma boutique <span>•</span> Livraison offerte dès 60 €</div>
+  <header class="header">
+    <a class="brand" href="#accueil" aria-label="Atelier, accueil"><span class="brand-mark">A</span><span>atelier<span class="brand-dot">.</span></span></a>
+    <nav aria-label="Navigation principale"><a href="#boutique">La boutique</a><a href="#histoire">Notre histoire</a><a href="#contact">Contact</a></nav>
+    <div class="header-actions"><button class="icon-button search-toggle" id="search-toggle" aria-label="Rechercher un article" aria-expanded="false">⌕</button><button class="bag-button" id="open-cart" aria-label="Ouvrir le panier">Panier <span id="cart-count">0</span></button><button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button></div>
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="Coiffure Élégance, accueil"><span class="brand-mark">É</span><span>Coiffure <b>Élégance</b></span></a>
+    <nav aria-label="Navigation principale">
+      <a href="#accueil">Accueil</a><a href="#services">Nos services</a><a href="#galerie">Galerie</a><a href="#contact">Contact</a>
     </nav>
+    <a class="nav-cta" href="https://wa.me/2250710066132?text=Bonjour%2C%20je%20souhaite%20prendre%20rendez-vous%20au%20salon." target="_blank" rel="noopener noreferrer">Prendre rendez-vous <span aria-hidden="true">↗</span></a>
   </header>
-  
- 
-  <h1>Coiffure Élégance</h1>
-  <p>Votre, salon de coiffure à Abidjan. Style, Propréte, Professionnalisme.</p>
-  
-  <div class="bloc-presentation">
-    <div>
-       <p>Depuis 3 ans, nous sublimons votre beaute: Coupe homme, femme, enfant, tresses, mèches. Prenez RDV en 1 chic.</p>
-    </div>
-    <img src="photo1.png" alt="salon de coiffure"> 
-  </div>
-  
-  <h2 id="objectifs">Nos services</h2>
-    <ol>
-      <li>Coupe & Coiffage: 5000Fr</li>
-      <li>Tresses & Mèches: à partir de 15000Fr</li>
-      <li>Soins & Lavage: 3000Fr</li>
-    </ol>  
-  <h2 id="galerie">Notre Galerie</he>
-    <div class="galerie"> 
-      
-      <img src="coupehomme.png" alt="coupe homme">
-      <img src="tresses.png" alt="Tresses">
-      <img src="meches.png" alt="Mèches">
-    </div>
-  
-  <h2 id="contact">Reservez Maintenant</h2>
-  <a href="https://wa.me/2250710066132">Prends RDV sur whatsapp</a> 
-  </h2>
-  <footer>
-    <p>©2026 coiffure Élégance. Abidjan cocody.</p>
-    <p>Ouvert du Mardi au Dimanche : 8h - 20h</p>
-  </footer>
-  
-</body>
-</html>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-copy"><p class="eyebrow">LE BEAU, TOUT SIMPLEMENT</p><h1>Des objets faits<br>pour <em>durer.</em></h1><p class="hero-text">Découvrez une sélection de pièces choisies avec soin, imaginées pour apporter un peu plus de beauté au quotidien.</p><a class="button dark" href="#boutique">Explorer la boutique <span>↗</span></a><div class="hero-note"><span class="note-stars">★★★★★</span><span>Créations choisies avec cœur</span></div></div>
+      <div class="hero-image"><img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1200&q=85" alt="Intérieur lumineux décoré avec des objets artisanaux"><div class="image-caption"><span>La sélection du moment</span><span>01 / 04</span></div></div>
+      <div class="hero-index">01 — 04</div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> SALON DE COIFFURE · ABIDJAN COCODY</p>
+        <h1>Révélez votre<br><em>élégance.</em></h1>
